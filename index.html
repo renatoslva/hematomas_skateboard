@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Hematomas — Revista Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+
+  /* ===================================================================
+     HEMATOMAS — marca de skate
+     Conceito visual: um "boletim de ocorrência" de pista de skate.
+     Fundo escuro (asfalto/pele no escuro) + cartões cor de kraft (pele)
+     + três tons de hematoma (roxo fresco, verde cicatrizando, vinho fundo)
+     usados como sistema de cor funcional (nível de dificuldade, selos etc).
+     =================================================================== */
+
+
+<body>
+
+<div class="atmosfera" aria-hidden="true"><span></span><span></span></div>
+
+<main class="estojo">
+  <div class="livro-wrap">
+    <div class="livro" id="livro">
+
+      <!-- PÁGINA 1 — apresentação da marca -->
+      <article class="pagina" data-index="0">
+        <div class="pagina-frente pagina-1">
+          <div class="cabecalho-pagina">
+            <span>Hematomas™</span><span>Registro Nº 001</span>
+          </div>
+          <div class="capa-corpo">
+            <div class="blot blot--roxo" aria-hidden="true"></div>
+            <div class="blot blot--verde" aria-hidden="true"></div>
+            <div class="blot blot--vinho" aria-hidden="true"></div>
+            <h1 class="marca-titulo">HEMATOMAS</h1>
+            <p class="marca-subtitulo">Roupa e equipamento pra quem cai e levanta de novo.</p>
+
+            <div class="ficha">
+              <div class="ficha-linha"><span class="ficha-label">Causa:</span><span>tentativa de kickflip que quase deu certo</span></div>
+              <div class="ficha-linha"><span class="ficha-label">Diagnóstico:</span><span>paixão crônica por concreto e quatro rodas</span></div>
+              <div class="ficha-linha"><span class="ficha-label">Prognóstico:</span><span>de volta pra rua amanhã de manhã</span></div>
+            </div>
+
+            <p class="historia">Hematomas nasceu na rua, não no escritório. Todo truque novo cobra um preço — um joelho ralado, um pulso torto, uma marca roxa que muda de cor a cada dia que passa. Em vez de esconder essa marca, a gente resolveu vestir ela. Cada peça carrega o mesmo recado: caiu, doeu, e amanhã você tenta de novo.</p>
+          </div>
+          <div class="rodape-capa">
+            <div class="selo">100% RUA<br>SÃO PAULO</div>
+            <span class="dica-folhear">folheie →</span>
+          </div>
+        </div>
+        <div class="pagina-verso"></div>
+      </article>
+
+      <!-- PÁGINA 2 — história do skate -->
+      <article class="pagina" data-index="1">
+        <div class="pagina-frente pagina-interna">
+          <div class="cabecalho-pagina"><span>Hematomas™</span><span>História do Skate</span></div>
+          <div class="pagina-corpo">
+            <p class="eyebrow">Do sidewalk surfing ao pódio olímpico</p>
+            <h2 class="titulo-secao">HISTÓRIA DO SKATE</h2>
+
+            <div class="linha-tempo">
+              <div class="marco" style="--cor-marco:var(--roxo)">
+                <p class="marco-ano">Anos 1950</p>
+                <p class="marco-titulo">Nasce na Califórnia</p>
+                <p class="marco-texto">Surfistas sem onda pra pegar adaptam rodinhas de patins em tábuas de madeira pra "surfar" no asfalto. Nasce o sidewalk surfing.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--verde)">
+                <p class="marco-ano">1959</p>
+                <p class="marco-titulo">Primeiro skate industrial</p>
+                <p class="marco-texto">A Roller Derby lança o primeiro skate produzido em escala industrial, marcando o início da era comercial do esporte.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--vinho)">
+                <p class="marco-ano">Anos 1970</p>
+                <p class="marco-titulo">A virada da roda</p>
+                <p class="marco-texto">As rodas de poliuretano chegam com muito mais aderência. Skatistas invadem piscinas vazias e nascem as manobras verticais.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--roxo)">
+                <p class="marco-ano">Fim dos anos 1970</p>
+                <p class="marco-titulo">O Ollie</p>
+                <p class="marco-texto">Alan "Ollie" Gelfand inventa o salto sem as mãos que vira a base de quase toda manobra moderna do skate.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--verde)">
+                <p class="marco-ano">Anos 1980</p>
+                <p class="marco-titulo">Pra rua</p>
+                <p class="marco-texto">Com skateparks fechando por causa do seguro, o skate migra pra rua: escada, corrimão e meio-fio viram pista.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--vinho)">
+                <p class="marco-ano">1999</p>
+                <p class="marco-titulo">Mainstream</p>
+                <p class="marco-texto">Tony Hawk fecha o primeiro 900 da história num X Games, e o skate estoura de vez no mundo todo.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--roxo)">
+                <p class="marco-ano">2002</p>
+                <p class="marco-titulo">Profissionalização</p>
+                <p class="marco-texto">Danny Way apresenta a Mega Rampa. Ligas como a Street League levam o circuito profissional pra outro patamar.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--verde)">
+                <p class="marco-ano">Brasil</p>
+                <p class="marco-titulo">Brasil na elite</p>
+                <p class="marco-texto">Bob Burnquist se torna um dos maiores nomes da história do skate mundial, com décadas de carreira e recordes no vertical e na mega rampa.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--vinho)">
+                <p class="marco-ano">2021</p>
+                <p class="marco-titulo">Olimpíadas</p>
+                <p class="marco-texto">O skate estreia nos Jogos de Tóquio. Rayssa Leal leva a prata no street aos 13 anos, a atleta mais jovem da história a subir num pódio olímpico pelo Brasil.</p>
+              </div>
+              <div class="marco" style="--cor-marco:var(--roxo)">
+                <p class="marco-ano"><p class="marco-ano">Hoje</p>
+                <p class="marco-titulo">A história continua</p>
+                <p class="marco-texto">Mais pistas públicas, mais campeonatos, mais gente andando. Cada queda continua sendo, como sempre foi, parte da história.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rodape-pagina">Caso Nº 02/05</div>
+        </div>
+        <div class="pagina-verso"></div>
+      </article>
+
+      <!-- PÁGINA 3 — manobras e vídeos -->
+      <article class="pagina" data-index="2">
+        <div class="pagina-frente pagina-interna">
+          <div class="cabecalho-pagina"><span>Hematomas™</span><span>Manobras &amp; Vídeos</span></div>
+          <div class="pagina-corpo">
+            <p class="eyebrow">Sintomas observados na pista</p>
+            <h2 class="titulo-secao">MANOBRAS</h2>
+
+            <div class="lista-manobras">
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">Ollie</span><span class="manobra-nivel nivel-facil"><span class="ponto-nivel"></span>Fácil</span></div>
+                <p class="manobra-desc">O salto que é a base de tudo. Sem ele, nenhuma outra manobra existe.</p>
+              </div>
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">Shove-it</span><span class="manobra-nivel nivel-facil"><span class="ponto-nivel"></span>Fácil</span></div>
+                <p class="manobra-desc">A tábua gira 180° debaixo dos seus pés, sem virar de ponta-cabeça.</p>
+              </div>
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">Kickflip</span><span class="manobra-nivel nivel-medio"><span class="ponto-nivel"></span>Médio</span></div>
+                <p class="manobra-desc">A tábua roda no ar antes de voltar pros seus pés. O clássico dos clássicos.</p>
+              </div>
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">Boardslide</span><span class="manobra-nivel nivel-medio"><span class="ponto-nivel"></span>Médio</span></div>
+                <p class="manobra-desc">O skate desliza de lado em cima do rail ou do meio-fio.</p>
+              </div>
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">50-50 Grind</span><span class="manobra-nivel nivel-medio"><span class="ponto-nivel"></span>Médio</span></div>
+                <p class="manobra-desc">Os dois trucks deslizando juntos em cima do obstáculo.</p>
+              </div>
+              <div class="manobra">
+                <div class="manobra-topo"><span class="manobra-nome">Tre Flip</span><span class="manobra-nivel nivel-dificil"><span class="ponto-nivel"></span>Difícil</span></div>
+                <p class="manobra-desc">Kickflip com giro de 360°. Um dos mais difíceis de fechar limpo.</p>
+              </div>
+            </div>
+
+            <p class="subtitulo-secao">Registros em vídeo</p>
+            <div class="video-grid">
+              <button class="video-card" onclick="mostrarToast('Vídeo em breve 🛹')">
+                <span class="video-tag">Prova Nº01</span><span class="video-play">▶</span>
+                <span class="video-legenda">Sessão de rua no centro de SP</span>
+              </button>
+              <button class="video-card" onclick="mostrarToast('Vídeo em breve 🛹')">
+                <span class="video-tag">Prova Nº02</span><span class="video-play">▶</span>
+                <span class="video-legenda">Melhores quedas do mês</span>
+              </button>
+              <button class="video-card" onclick="mostrarToast('Vídeo em breve 🛹')">
+                <span class="video-tag">Prova Nº03</span><span class="video-play">▶</span>
+                <span class="video-legenda">Treino livre no bowl</span>
+              </button>
+              <button class="video-card" onclick="mostrarToast('Vídeo em breve 🛹')">
+                <span class="video-tag">Prova Nº04</span><span class="video-play">▶</span>
+                <span class="video-legenda">Raw clips — edição 01</span>
+              </button>
+            </div>
+          </div>
+          <div class="rodape-pagina">Caso Nº 03/05</div>
+        </div>
+        <div class="pagina-verso"></div>
+      </article>
+
+      <!-- PÁGINA 4 — pistas de São Paulo -->
+      <article class="pagina" data-index="3">
+        <div class="pagina-frente pagina-interna">
+          <div class="cabecalho-pagina"><span>Hematomas™</span><span>Pistas de SP</span></div>
+          <div class="pagina-corpo">
+            <p class="eyebrow">Onde as marcas acontecem</p>
+            <h2 class="titulo-secao">LOCAIS DE OCORRÊNCIA</h2>
+
+            <div class="lista-pistas">
+              <div class="pista">
+                <span class="pista-pin" aria-hidden="true"></span>
+                <div class="pista-info">
+                  <div class="pista-topo"><span class="pista-nome">Pista do Chuvisco</span><span class="pista-zona">Zona Sul</span></div>
+                  <p class="pista-endereco">R. Ipiranga, 792 – Jardim Aeroporto, São Paulo – SP</p>
+                  <p class="pista-nota">Pista plana e inclinada, uma das maiores áreas públicas de skate da cidade. Aberta todos os dias, entrada gratuita.</p>
+                </div>
+              </div>
+              <div class="pista">
+                <span class="pista-pin" aria-hidden="true"></span>
+                <div class="pista-info">
+                  <div class="pista-topo"><span class="pista-nome">Vans Skatepark São Paulo</span><span class="pista-zona">Zona Oeste</span></div>
+                  <p class="pista-endereco">Parque Cândido Portinari, Vila Hamburguesia, São Paulo – SP</p>
+                  <p class="pista-nota">Modalidade Park — a primeira pista do tipo na América do Sul. Gratuita, ao lado do Parque Villa-Lobos.</p>
+                </div>
+              </div>
+              <div class="pista">
+                <span class="pista-pin" aria-hidden="true"></span>
+                <div class="pista-info">
+                  <div class="pista-topo"><span class="pista-nome">Centro de Esportes Radicais</span><span class="pista-zona">Bom Retiro</span></div>
+                  <p class="pista-endereco">Av. Presidente Castelo Branco, 5700 – Bom Retiro, São Paulo – SP</p>
+                  <p class="pista-nota">Street, banks, bowl, minirrampa e pump track pra todos os níveis. Gratuita.</p>
+                </div>
+              </div>
+              <div class="pista">
+                <span class="pista-pin" aria-hidden="true"></span>
+                <div class="pista-info">
+                  <div class="pista-topo"><span class="pista-nome">Pista da Mooca</span><span class="pista-zona">Zona Leste</span></div>
+                  <p class="pista-endereco">R. Taquari, 635 – Mooca, São Paulo – SP</p>
+                  <p class="pista-nota">Pista de bairro, boa pra treinar num ritmo mais tranquilo.</p>
+                </div>
+              </div>
+              <div class="pista">
+                <span class="pista-pin" aria-hidden="true"></span>
+                <div class="pista-info">
+                  <div class="pista-topo"><span class="pista-nome">Pista da Vila Guarani</span><span class="pista-zona">Zona Sul</span></div>
+                  <p class="pista-endereco">R. Lussanvira, 178 – Vila Guarani, São Paulo – SP</p>
+                  <p class="pista-nota">Mais uma opção gratuita na zona sul da cidade.</p>
+                </div>
+              </div>
+            </div>
+            <p class="pistas-rodape">São Paulo tem mais de 120 pistas públicas espalhadas pela cidade. A lista completa está no site da Prefeitura de São Paulo.</p>
+          </div>
+          <div class="rodape-pagina">Caso Nº 04/05</div>
+        </div>
+        <div class="pagina-verso"></div>
+      </article>
+
+      <!-- PÁGINA 5 — loja -->
+      <article class="pagina" data-index="4">
+        <div class="pagina-frente pagina-interna">
+          <div class="cabecalho-pagina"><span>Hematomas™</span><span>Loja</span></div>
+          <div class="pagina-corpo">
+            <div class="loja-cabecalho">
+              <div>
+                <p class="eyebrow">Equipamento e vestuário</p>
+                <h2 class="titulo-secao">LOJA</h2>
+              </div>
+              <span class="sacola">Sacola (<span id="carrinhoCount">0</span>)</span>
+            </div>
+
+            <p class="loja-secao-titulo">Skate</p>
+            <div class="produto-grid">
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--roxo)">SH</div>
+                <span class="produto-nome">Shape Hematomas Pro Model</span>
+                <span class="produto-preco">R$ 349,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Shape Pro Model')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--verde)">TR</div>
+                <span class="produto-nome">Truck Hematomas Street 5.5 (par)</span>
+                <span class="produto-preco">R$ 219,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Truck Street 5.5')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--vinho)">RD</div>
+                <span class="produto-nome">Rodas Hematomas 52mm (jogo)</span>
+                <span class="produto-preco">R$ 89,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Rodas 52mm')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--roxo)">RL</div>
+                <span class="produto-nome">Rolamentos Hematomas ABEC-7</span>
+                <span class="produto-preco">R$ 59,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Rolamentos ABEC-7')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--verde)">LX</div>
+                <span class="produto-nome">Lixa Hematomas Grip</span>
+                <span class="produto-preco">R$ 34,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Lixa Grip')">Adicionar</button>
+              </div>
+            </div>
+
+            <p class="loja-secao-titulo">Vestuário</p>
+            <div class="produto-grid">
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--vinho)">CM</div>
+                <span class="produto-nome">Camiseta Roxo Fresco</span>
+                <span class="produto-preco">R$ 89,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Camiseta Roxo Fresco')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--roxo)">ML</div>
+                <span class="produto-nome">Moletom Cicatriz</span>
+                <span class="produto-preco">R$ 179,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Moletom Cicatriz')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--verde)">BN</div>
+                <span class="produto-nome">Boné Stamp</span>
+                <span class="produto-preco">R$ 79,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Boné Stamp')">Adicionar</button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-selo" style="background:var(--vinho)">SR</div>
+                <span class="produto-nome">Shorts Concreto</span>
+                <span class="produto-preco">R$ 99,90</span>
+                <button class="produto-btn" onclick="adicionarAoCarrinho('Shorts Concreto')">Adicionar</button>
+              </div>
+            </div>
+          </div>
+          <div class="rodape-pagina">Caso Nº 05/05</div>
+        </div>
+        <div class="pagina-verso"></div>
+      </article>
+
+    </div>
+  </div>
+
+  <nav class="controles" aria-label="Navegação da revista">
+    <button id="btnPrev" class="btn-nav" aria-label="Página anterior">‹</button>
+    <div class="pontos" id="pontos"></div>
+    <button id="btnNext" class="btn-nav" aria-label="Próxima página">›</button>
+  </nav>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // pega todas as páginas do livro, na ordem em que aparecem no HTML
+  var paginas = Array.prototype.slice.call(document.querySelectorAll('.pagina'));
+  var total = paginas.length;
+  var atual = 0; // índice da página "aberta" no momento (0 = capa)
+
+  var btnPrev = document.getElementById('btnPrev');
+  var btnNext = document.getElementById('btnNext');
+  var pontosContainer = document.getElementById('pontos');
+  var livro = document.getElementById('livro');
+
+  // cria um pontinho de navegação pra cada página, clicável
+  paginas.forEach(function(_, i){
+    var ponto = document.createElement('button');
+    ponto.className = 'ponto';
+    ponto.setAttribute('aria-label', 'Ir para a página ' + (i + 1));
+    ponto.addEventListener('click', function(){ irPara(i); });
+    pontosContainer.appendChild(ponto);
+  });
+  var pontos = Array.prototype.slice.call(pontosContainer.children);
+
+  // desenha o estado atual: quais páginas estão "viradas" e a pilha (z-index)
+  function render(){
+    paginas.forEach(function(pagina, i){
+      if (i < atual){
+        pagina.classList.add('virada');
+        pagina.style.zIndex = i; // páginas já viradas ficam no fundo, na ordem em que foram viradas
+      } else {
+        pagina.classList.remove('virada');
+        pagina.style.zIndex = total - i; // páginas por vir ficam empilhadas por cima
+      }
+    });
+    pontos.forEach(function(p, i){ p.classList.toggle('ativo', i === atual); });
+    btnPrev.disabled = atual === 0;
+    btnNext.disabled = atual === total - 1;
+  }
+
+  function irPara(indice){
+    atual = Math.max(0, Math.min(total - 1, indice));
+    render();
+  }
+  function proxima(){ if (atual < total - 1) irPara(atual + 1); }
+  function anterior(){ if (atual > 0) irPara(atual - 1); }
+
+  btnNext.addEventListener('click', proxima);
+  btnPrev.addEventListener('click', anterior);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight') proxima();
+    if (e.key === 'ArrowLeft') anterior();
+  });
+
+  // deslizar o dedo pra folhear no celular
+  var toqueX = 0;
+  livro.addEventListener('touchstart', function(e){ toqueX = e.changedTouches[0].clientX; }, { passive:true });
+  livro.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - toqueX;
+    if (Math.abs(dx) > 40){ dx < 0 ? proxima() : anterior(); }
+  }, { passive:true });
+
+  render();
+
+  // aviso rápido no rodapé da tela (usado pelos vídeos)
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  window.mostrarToast = function(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('visivel');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('visivel'); }, 2200);
+  };
+
+  // sacola da loja (contador simples, some ao recarregar a página)
+  var carrinho = 0;
+  var carrinhoEl = document.getElementById('carrinhoCount');
+  window.adicionarAoCarrinho = function(nome){
+    carrinho++;
+    carrinhoEl.textContent = carrinho;
+    mostrarToast(nome + ' adicionado à sacola');
+  };
+})();
+</script>
+</body>
+</html>
